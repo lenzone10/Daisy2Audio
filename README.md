@@ -22,10 +22,12 @@ Ipovedenti (UICI) non ha collaborato allo sviluppo e non sponsorizza il progetto
 
 ## Scaricare e avviare Daisy2Audio
 
-Daisy2Audio è un programma portatile per Windows 10 e Windows 11 a 64 bit
-(x64). Quando la versione sarà disponibile nella sezione Releases, scarica
-lo ZIP, estrai tutto il contenuto in una cartella e avvia `Daisy2Audio.exe`.
+Daisy2Audio è un programma portatile per Windows 10 e Windows 11 a 64 bit (x64).
 
+[Scarica Daisy2Audio 2.0 per Windows](https://github.com/lenzone10/Daisy2Audio/releases/download/v2.0/Daisy2Audio-2.0-portatile.zip)
+
+Estrai tutto il contenuto dello ZIP in una cartella scrivibile e avvia
+`Daisy2Audio.exe`.
 Al primo avvio viene mostrata la licenza d’uso. Puoi aprire il manuale
 premendo F1 oppure scegliendo Aiuto → Manuale.
 
