@@ -19,3 +19,32 @@ portale ufficiale, nella finestra del browser integrata nel programma.
 Daisy2Audio è un progetto indipendente, distribuito gratuitamente secondo
 la licenza d’uso inclusa nel pacchetto. L’Unione Italiana dei Ciechi e degli
 Ipovedenti (UICI) non ha collaborato allo sviluppo e non sponsorizza il progetto.
+
+## Scaricare e avviare Daisy2Audio
+
+Daisy2Audio è un programma portatile per Windows 10 e Windows 11 a 64 bit
+(x64). Quando la versione sarà disponibile nella sezione Releases, scarica
+lo ZIP, estrai tutto il contenuto in una cartella e avvia `Daisy2Audio.exe`.
+
+Al primo avvio viene mostrata la licenza d’uso. Puoi aprire il manuale
+premendo F1 oppure scegliendo Aiuto → Manuale.
+
+## Accessibilità
+
+Daisy2Audio è utilizzabile da tastiera. Il collaudo di accessibilità
+è stato svolto principalmente con NVDA. Alcune funzioni sono state
+verificate anche con JAWS.
+
+## Assistenza
+
+Per segnalare un problema, usa Aiuto → Segnala un problema.
+Daisy2Audio prepara un messaggio con gli ultimi eventi diagnostici
+allegati, che puoi rileggere prima dell’invio.
+
+Per altre richieste, usa Aiuto → Contatta l’autore.
+
+## Licenza
+
+Daisy2Audio è gratuito. Puoi condividere il pacchetto originale
+completo, con le licenze incluse. La licenza d’uso nel pacchetto
+riporta le condizioni di ridistribuzione e modifica.
